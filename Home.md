@@ -1,63 +1,95 @@
-# 🎨 Welcome to the ColorMinds.fun Wiki
+# 🎨 ColorMinds.fun AI Coloring Pages Wiki
 
-[**ColorMinds.fun**](https://colorminds.fun) is an AI-powered tool that transforms text prompts into printable black-and-white coloring pages.  
-Here you’ll find documentation, tips, and creative ideas to make the most of your AI coloring experience.
+Welcome to the official documentation and knowledge hub for [**ColorMinds.fun**](https://colorminds.fun) —  
+the **free AI-powered coloring page generator** that turns your text prompts into printable line art.  
+Perfect for kids, educators, and creative artists who want to explore the joy of AI-generated art.
+
+🧩 *Create, print, and color — all powered by creative AI.*
 
 ---
 
-## 🚀 Quick Start
-1. Visit 👉 [**ColorMinds.fun**](https://colorminds.fun)
-2. Enter your idea or description — for example:  
+## 🚀 Quick Start Guide
+
+1. Visit 👉 [https://colorminds.fun](https://colorminds.fun)  
+2. Enter your idea or prompt, such as:  
 a cute panda holding a balloon, line art style
-3. Download and print your AI-generated coloring page!
+3. Watch the AI generate a crisp black-and-white coloring page you can download and print instantly!  
+4. No sign-up, no watermark — just creativity.
 
 ---
 
-## 🧠 Documentation Index
+## 📘 Documentation Index
 
-### 📘 General Information
+### 🧠 General Info
 - [**Docs & FAQ**](https://github.com/superstonne/colorminds-fun/wiki/ColorMinds.fun-%E2%80%93-Docs-&-FAQ)  
-Learn what ColorMinds is, key features, and answers to common questions.
+Overview of features, usage, and common questions about ColorMinds.fun.
 
 - [**How It Works – The AI Behind ColorMinds**](https://github.com/superstonne/colorminds-fun/wiki/How-It-Works-%E2%80%93-The-AI-Behind-ColorMinds)  
-Understand the AI process that turns your words into creative line art.
+Learn how ColorMinds.fun uses diffusion models and post-processing to generate beautiful line art.
 
 ---
 
 ### ✍️ Creative Tools & Tips
 - [**AI Prompt Tips & Best Practices**](https://github.com/superstonne/colorminds-fun/wiki/AI-Prompt-Tips-&-Best-Practices)  
-Learn how to write better prompts to get stunning results.
+Writing better prompts for stunning, printable results.
 
 - [**Creative Ideas for Coloring Pages**](https://github.com/superstonne/colorminds-fun/wiki/Creative-Ideas-for-Coloring-Pages)  
-Inspiration and examples for kids, artists, and educators.
+Inspiration for fun, educational, and themed AI coloring projects.
 
 ---
 
-### 🧩 Resources & Community
-- [Project Repository](https://github.com/superstonne/colorminds-fun)  
-Explore the open-source structure behind ColorMinds.fun.
-
-- [Demo Gist Tutorial](https://gist.github.com/superstonne/3ec377c90bfa128fe7bba3a919f90475)  
-A Markdown demo showing how to use AI prompts.
-
-- [Official Website](https://colorminds.fun)  
-Generate your own coloring pages now!
+## 🌟 Highlights
+- 🧠 AI-powered coloring pages built with **Next.js + Vercel + Diffusion AI**  
+- 🖨️ Free to use and printable in high resolution  
+- 🎨 Designed for all ages — kids, teachers, designers, and AI lovers  
+- 🌍 Available worldwide — English + 中文 supported  
 
 ---
 
-## 💡 About This Wiki
+## 📚 Additional Resources
+- 🧩 [Project Repository](https://github.com/superstonne/colorminds-fun)  
+Open source project overview.
+
+- 🧠 [Demo Gist Tutorial](https://gist.github.com/superstonne/3ec377c90bfa128fe7bba3a919f90475)  
+Example Markdown tutorial with live prompts.
+
+- 🌈 [Official Website](https://colorminds.fun)  
+Try it now — your creative playground powered by AI.
+
+---
+
+## 🧭 Wiki Navigation
+| Section | Description |
+|----------|--------------|
+| [Docs & FAQ](https://github.com/superstonne/colorminds-fun/wiki/ColorMinds.fun-%E2%80%93-Docs-&-FAQ) | Learn the basics and get quick answers |
+| [How It Works](https://github.com/superstonne/colorminds-fun/wiki/How-It-Works-%E2%80%93-The-AI-Behind-ColorMinds) | Discover the AI process behind each creation |
+| [AI Prompt Tips](https://github.com/superstonne/colorminds-fun/wiki/AI-Prompt-Tips-&-Best-Practices) | Learn how to craft powerful prompts |
+| [Creative Ideas](https://github.com/superstonne/colorminds-fun/wiki/Creative-Ideas-for-Coloring-Pages) | Get inspiration for your next project |
+
+---
+
+## 🖼️ Example Showcase
+
+![ColorMinds.fun – AI Coloring Example](https://colorminds.fun/static/og-image.png "AI Coloring Example – ColorMinds.fun")
+
+---
+
+## 🧩 About This Wiki
+
 This Wiki is part of the [ColorMinds.fun](https://colorminds.fun) ecosystem —  
-a creative AI project built with **Next.js**, **Vercel**, and advanced **AI diffusion models**.  
+a creative AI platform built by passionate developers and artists.
 
-It serves as an open documentation hub for the community and helps spread creative knowledge about AI-driven coloring.
+It’s designed as a living document — continuously updated with new ideas, guides, and tutorials.
 
----
-
-### 🌐 Connect With Us
-- Website: [https://colorminds.fun](https://colorminds.fun)  
-- Twitter / X: [@ColorMindsAI](https://x.com/jaydenhe120591)
-- GitHub: [superstonne/colorminds-fun](https://github.com/superstonne/colorminds-fun)
+_Last updated: {{Today’s date}}_
 
 ---
 
-✨ *Made with ❤️ by the ColorMinds Team — Explore creativity through AI coloring.*
+### 🌐 Official Links
+- 🌈 [ColorMinds.fun](https://colorminds.fun) — Free AI Coloring Page Generator  
+- 💬 [GitHub Repository](https://github.com/superstonne/colorminds-fun)  
+- 🧠 [Demo Gist](https://gist.github.com/superstonne/3ec377c90bfa128fe7bba3a919f90475)  
+
+---
+
+✨ *Made with ❤️ by the ColorMinds Team — explore creativity through AI coloring.*
