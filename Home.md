@@ -55,7 +55,7 @@ It serves as an open documentation hub for the community and helps spread creati
 
 ### 🌐 Connect With Us
 - Website: [https://colorminds.fun](https://colorminds.fun)  
-- Twitter / X: [@ColorMindsAI](https://twitter.com) *(optional)*  
+- Twitter / X: [@ColorMindsAI](https://x.com/jaydenhe120591)
 - GitHub: [superstonne/colorminds-fun](https://github.com/superstonne/colorminds-fun)
 
 ---
