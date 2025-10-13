@@ -6,9 +6,6 @@ Perfect for kids, educators, and creative artists who want to explore the joy of
 
 🧩 *Create, print, and color — all powered by creative AI.*
 
-![ColorMinds.fun – Free AI Coloring Page Generator](/images/og-image.png)
-
-
 ---
 
 ## 🚀 Quick Start Guide
