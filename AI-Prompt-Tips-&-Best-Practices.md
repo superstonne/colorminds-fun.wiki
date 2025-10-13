@@ -18,3 +18,19 @@ Writing better prompts helps you get beautiful and creative coloring pages with 
 ---
 
 ## 🌟 Prompt Examples
+a space explorer cat floating with stars, line art style
+a castle with dragons, fantasy coloring page
+kids playing in the park, cartoon outline
+
+---
+
+## 🔗 Generate Yours
+Try these prompts live at 👉 [https://colorminds.fun](https://colorminds.fun)
+
+---
+
+### 🔗 Related Pages
+- [Docs & FAQ](https://github.com/superstonne/colorminds-fun/wiki/ColorMinds.fun-%E2%80%93-Docs-&-FAQ)
+- [How It Works](https://github.com/superstonne/colorminds-fun/wiki/How-It-Works)
+- [Creative Ideas](https://github.com/superstonne/colorminds-fun/wiki/Creative-Ideas)
+
